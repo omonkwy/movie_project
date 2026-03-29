@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+new_nenv/
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data files (large)
+*.csv
+*.xlsx
+*.xls
+data/
+
+# Tableau temp files
+*.twb
+*.twbx
+!tableau/*.twbx
+
+# OS
+.DS_Store
+Thumbs.db
