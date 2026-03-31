@@ -86,10 +86,6 @@
 
 ![仪表盘概览](images/dashboard_overview.png)
 
-### 在线访问
-
-点击查看 [交互式仪表盘](https://public.tableau.com/views/... )（请替换为你的 Tableau Public 链接）
-
 ## 项目结构
 movie-industry-analytics/
 │
@@ -164,8 +160,8 @@ seaborn>=0.11.0
 
 ## 作者
 
-[你的姓名]  
-[GitHub 主页链接]  
+[omonkwy]  
+[https://github.com/omonkwy/movie_project.git] 
 
 
 ## 许可证
